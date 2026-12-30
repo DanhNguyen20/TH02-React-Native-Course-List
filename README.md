@@ -58,7 +58,7 @@ npm start
 
 **GitHub Repository:**
 
-[Dán link GitHub tại đây]
+Link: https://github.com/DanhNguyen20/TH02-React-Native-Course-List
 
 **Expo Project:**
 
